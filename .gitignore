@@ -1,0 +1,24 @@
+# Synthetic patient data
+data/
+
+# Python virtual environment
+.venv/
+
+# Python cache
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# Synthea executable
+*.jar
+
+# Environment variables and credentials
+.env
+.env.*
+
+# Local editor settings
+.vscode/
+
+# Operating system files
+.DS_Store
+Thumbs.db
